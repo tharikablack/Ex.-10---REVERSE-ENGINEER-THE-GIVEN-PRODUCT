@@ -33,10 +33,12 @@
 ## Input:
 
 ### Output:
+<img width="900" height="522" alt="image" src="https://github.com/user-attachments/assets/dfd91d85-ca80-447e-8938-96125c1918bb" />
+
 
 
 ### Name:
-### Register Number:
+### Register Number:26018776
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
